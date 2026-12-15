@@ -11,7 +11,7 @@
     react-app[app-name="blackbird-search"] li,
     ul[data-testid="mark-as-action-menu-list"] *,
     div[class^="prc-PageHeader-Actions"][data-component="PH_Actions"] *,
-    button[data-dd-action-name="pull_requests.merge.view_status"] *,
+    button[data-telemetry-action="pull_requests.merge.view_status"] *,
     section[data-overview-sidebar-item="true"] *
 ) > :not(
     .State--merged,
@@ -22,8 +22,7 @@
     a[href*="/discussions"],
     .hx_anim-fade-out,
     a[href$="state=closed"] > span,
-    h2:has(> a[href$="/deployments"]) + ul > li,
-    button[data-testid="checks-status-badge-icon"]
+    h2:has(> a[href$="/deployments"]) + ul > li
 ) > :is(
     /* issue icon */
     svg.octicon-issue-closed,
